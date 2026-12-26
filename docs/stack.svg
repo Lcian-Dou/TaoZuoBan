@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="30" viewBox="0 0 384 30" role="img" aria-label="JavaScript, Three.js r170, WebGL, MIT">
+  <g fill="#05443c">
+    <rect width="104" height="30" rx="15" fill="#ffde8d"/>
+    <rect x="112" width="118" height="30" rx="15" fill="#bce5d7"/>
+    <rect x="238" width="82" height="30" rx="15" fill="#ffc4ae"/>
+    <rect x="328" width="56" height="30" rx="15"/>
+  </g>
+  <g text-anchor="middle" fill="#073e36" font-family="Arial,sans-serif" font-size="14" font-weight="bold">
+    <text x="52" y="20">JavaScript</text>
+    <text x="171" y="20">Three.js r170</text>
+    <text x="279" y="20">WebGL</text>
+    <text x="356" y="20" fill="#fff5e3">MIT</text>
+  </g>
+</svg>

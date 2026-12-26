@@ -1,0 +1,10 @@
+node_modules/
+media/
+mobile-frames/
+local-art.js
+*.mp4
+*.wav
+*.mp3
+*.zip
+.env*
+.wrangler/
