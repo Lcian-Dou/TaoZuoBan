@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffdf7">
+<title>桃作伴 · 衡水桃醋交互展厅</title>
+<link rel="icon" href="media/art0.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar"><button class="backBtn" type="button" aria-label="返回上一页" hidden></button>
+<a href="#home" class="logo" aria-label="桃作伴首页"><img src="media/art0.webp" alt=""><img src="media/brand.svg" alt="桃作伴"></a>
+<nav><a href="#home">展厅首页</a><a href="#pack">桃醋包装</a><a href="#craft">文创周边</a><a href="#spaces">空间与读物</a><a href="#app">手机商城</a></nav>
+<div class="tools"><button id="theme" aria-label="切换到夜间模式"></button><button id="speaker" aria-label="背景音乐"></button><button id="search" aria-label="搜索展品" title="搜索展品" data-icon="search"></button><a href="#saved" class="saved" data-icon="heart" aria-label="我的收藏"><span>我的收藏</span></a></div>
+</div></header>
+<main id="main"></main>
+<footer><div class="wrap foot"><a href="#home" class="logo"><img src="media/art0.webp" alt=""><img src="media/brand.svg" alt="桃作伴"></a><div class="credits"><div class="footLinks"><button id="discover" aria-haspopup="dialog">彩蛋/版本</button></div><small>创作者　逗号不方</small></div><button id="up">回到顶部</button></div></footer>
+<dialog id="cinema" aria-labelledby="filmTitle">
+<div class="filmTitle"><h2 id="filmTitle">桃作伴 <span>品牌短片</span></h2><button type="button" data-icon="close" aria-label="关闭视频"></button></div>
+<video id="storyFilm" playsinline controls preload="none" aria-label="桃作伴品牌短片"></video>
+<div class="filmChapters" aria-label="章节跳转"><button data-time="0">桃园初见</button><button data-time="32">采桃酿醋</button><button data-time="59">一桌家常</button><button data-time="73">市集尝鲜</button><button data-time="92">桃乡好礼</button></div>
+</dialog>
+<dialog id="finder"><div class="searchbar"><div data-icon="search"></div><input type="search" placeholder="搜索展品、角色或系列" id="q" aria-label="关键词"><button data-icon="close" aria-label="关闭搜索" onclick="finder.close()"></button></div><div id="result"></div></dialog>
+<dialog id="zoom"><div id="view"><div id="panSurface" tabindex="0" role="group" aria-label="滚轮或双指缩放，按住拖动，双击放大或复原"></div></div><div class="zoomtools"><button data-icon="minus" aria-label="缩小" data-factor=".8"></button><button id="percent" title="恢复原始大小">100%</button><button data-icon="plus" aria-label="放大" data-factor="1.25"></button></div><button class="float" aria-label="关闭大图" data-icon="close" onclick="zoom.close()"></button></dialog>
+<button id="toTop" type="button" title="回到顶部" aria-label="回到顶部" hidden></button>
+<audio id="orchard" src="orchard.mp3" preload="none" loop></audio>
+<div id="toast" role="status"></div>
+<script src="orbit-loader.js"></script><script src="catalog.js"></script><script src="app.js"></script><script src="studio.js"></script><script src="gallery.js"></script><script src="orchard.js"></script><script src="seasons.js"></script><script src="play.js"></script><script src="garden.js"></script>
+</body></html>
